@@ -1,0 +1,14 @@
+{
+  "name": "katka",
+  "version": "3.0.0",
+  "description": "Katka — česká asistentka pro majitelku apartmánu. Bez kódu, krok za krokem.",
+  "author": {
+    "name": "Katka kit"
+  },
+  "license": "MIT",
+  "keywords": [
+    "czech",
+    "vacation-rental",
+    "beginner"
+  ]
+}
