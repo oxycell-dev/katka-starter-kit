@@ -9,12 +9,12 @@
   "plugins": [
     {
       "name": "katka",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "description": "Katka — česká asistentka pro majitelku apartmánu. Bez kódu, krok za krokem.",
       "source": {
         "source": "archive",
-        "url": "https://raw.githubusercontent.com/oxycell-dev/katka-starter-kit/main/dist/katka-3.0.1.zip",
-        "sha256": "e854b0dedb4628cbb556b221c8c958ab9fd8fc00653caddeadcc521c1236f3e5"
+        "url": "https://raw.githubusercontent.com/oxycell-dev/katka-starter-kit/main/dist/katka-3.1.0.zip",
+        "sha256": "e684fbcb79099f96ba908040a7b42e7dd430e40024da7f1ca1c84f9733e06dde"
       }
     }
   ]

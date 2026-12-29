@@ -17,9 +17,10 @@ One lesson per sitting, 10–30 minutes, Rule 2 shape for every step.
 | 00 | What AI is: it is good at drafts and ideas, it can be wrong, she decides | she has asked you one real question |
 | 01 | The app: always the **Code** tab, her project folder selected under the message box | she opens you without help |
 | 01b | Talking instead of typing: the microphone in the app or on her keyboard (Wispr Flow is optional) | one message was spoken |
+| 01c | Which model when: Sonnet almost always, Opus for hard work or doubt (`modely`) | she switched to Opus and back once |
 | 02 | The property interview | `property-profile.md` exists |
 | 03 | Backup | the first „zálohuj“ is visible on github.com |
-| 04 | Her website (`website-designer`; most capable model) | she likes it on laptop and phone |
+| 04 | Her website (`website-designer`; Opus for the build) | she likes it on laptop and phone |
 | 05 | Publishing the website: she and Tom choose the hosting | the address opens on her phone |
 | 06 | Listing audits (`airbnb-optimizer`) | the first 3 fixes are live |
 | 07 | Google and marketing rhythm (`seo`, `marketing`) | one monthly batch is done |

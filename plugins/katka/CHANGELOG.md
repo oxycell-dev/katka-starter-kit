@@ -2,6 +2,14 @@
 
 Jedna věta na verzi. Katka ji řekne jednou, po aktualizaci.
 
+## 3.1.0 — 2026-12-29
+
+Už ti poradím, kdy stačí Sonnet a kdy přepnout na Opus, ať se vejdeš do předplatného; a pozor, poplatek z pobytu v Třeboni je od roku 2026 40 Kč, ne 35 Kč.
+
+- Nová dovednost „modely“: Sonnet pro skoro všechno, Opus na složité věci, Fable skoro nikdy.
+- Jak mít vždy nejnovější verzi modelu a jak se vejít do předplatného.
+- Velký web se teď staví na Opusu.
+
 ## 3.0.1 — 2026-12-27
 
 Umím se teď aktualizovat sama a mám opravenou sazbu poplatku z pobytu v Třeboni: od roku 2026 je to 40 Kč.

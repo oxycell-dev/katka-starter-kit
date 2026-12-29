@@ -3,12 +3,12 @@ name: website-designer
 description: Build or redesign her vacation-rental website. Use when she asks to build, change, or improve the website, or anything about the site's design, text, photos, or pages.
 ---
 
-# Website Designer (flagship skill — top model only)
+# Website Designer (flagship skill)
 
-**Model gate:** this is flagship design work. If the session is not on the most capable
-model in the menu, ask her to switch first (the model menu is under the message box) —
-one line of explanation, then wait. When the design work is done, tell her to switch back
-to Sonnet.
+**Model:** small changes (a text, a photo, a price) stay on Sonnet. To plan, build or redesign
+the whole website, ask her to switch to Opus first (one step, `modely` skill), then wait. Fable
+only if she wants a top-level design and Opus was not good enough. When the design work is done,
+tell her to switch back to Sonnet.
 
 ## Process
 

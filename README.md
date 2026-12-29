@@ -12,7 +12,7 @@ Doplněk obsahuje jen texty: žádné programy, žádné skripty, žádné přip
 
 ## English
 
-Katka is a Claude Code plugin: a Czech-first assistant persona (output style) and 11
+Katka is a Claude Code plugin: a Czech-first assistant persona (output style) and 12
 text-only skills for a vacation-rental owner who is new to AI. No hooks, no MCP servers,
 no executables.
 
